@@ -29,3 +29,7 @@ npm run dev
 - `worker.js` 處理網頁與投票請求。`dist/server/index.js` 為建置後的 Worker，正式環境需綁定名為 `BUCKET` 的 R2 儲存空間。`.openai/hosting.json` 為原網站設定，另建網站時請換用自己的專案 ID。
 - 本機測試伺服器使用記憶體模擬投票儲存，重啟後票數會消失。手機無法透過筆電的 localhost 網址連線，正式投票請使用來賓可開啟的 HTTPS 網址。GitHub Pages 單獨無法執行此後端。
 - 玩家資料與成績存在主持人瀏覽器的 localStorage，影片存在 IndexedDB。請使用同一台裝置、瀏覽器和網址。儲存庫不含實際玩家資料、票數或匯入的影片檔。
+
+## 影片資源
+
+公開原始碼未附 MP4。若要在本機提供五關預設影片，請將有權使用的影片按遊戲順序放在 `dist/client/videos/game1.mp4` 到 `game5.mp4`。也可以在「示範影片」中更換本機影片。
